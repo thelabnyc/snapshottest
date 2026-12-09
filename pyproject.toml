@@ -37,7 +37,7 @@ dev = [
     "nose2 (==0.16.0)",
     "django (==5.2.20)",
     "ruff (>=0.17.6)",
-    "tox-uv>=1.37.11",
+    "tox-uv>=1.37.12",
 ]
 
 [tool.hatch.build.targets.wheel]
