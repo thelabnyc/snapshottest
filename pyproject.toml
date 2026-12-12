@@ -31,7 +31,7 @@ snapshottest = "snapshottest.pytest"
 
 [dependency-groups]
 dev = [
-    "tox==4.68.1",
+    "tox==4.68.2",
     "pytest (==9.2.0)",
     "pytest-cov (==7.1.0)",
     "nose2 (==0.16.0)",
