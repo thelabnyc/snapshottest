@@ -37,7 +37,7 @@ test:
 
 publish-to-pypi:
   stage: release
-  image: registry.gitlab.com/thelabnyc/python:3.15.1472@sha256:e08deefd35ca47786a7055c81059aafee819f6a60f01530dec2bf1a439865b94
+  image: registry.gitlab.com/thelabnyc/python:3.15.1475@sha256:74e40fbe531a1d275827de67b1ba4d5768c98180f0bd6cd1b060bdb16b6c99fe
   rules:
     - if: $CI_COMMIT_TAG && $CI_COMMIT_REF_PROTECTED
   environment:
